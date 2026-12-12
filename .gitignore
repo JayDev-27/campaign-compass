@@ -1,0 +1,14 @@
+.venv/
+.env*
+__pycache__/
+.ruff_cache/
+.DS_Store
+dataset/
+starter/
+.work/
+*.zip
+*.jsonl
+log.txt
+output.csv
+agent-trace/
+code/evaluation/*.md
